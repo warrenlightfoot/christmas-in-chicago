@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:20261222-1030-midway@christmas-in-chicago
-DTSTAMP:20261219T200543Z
+DTSTAMP:20261219T202603Z
 DTSTART:20261222T163000Z
 DTEND:20261222T170000Z
 SUMMARY:Warren & Abby land at Midway (WN 1430)
@@ -25,7 +25,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261222-1240-portillos@christmas-in-chicago
-DTSTAMP:20261219T200543Z
+DTSTAMP:20261219T202603Z
 DTSTART:20261222T184000Z
 DTEND:20261222T193500Z
 SUMMARY:Lunch at Portillo's
@@ -40,7 +40,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261222-1340-posh@christmas-in-chicago
-DTSTAMP:20261219T200543Z
+DTSTAMP:20261219T202603Z
 DTSTART:20261222T194000Z
 DTEND:20261222T204000Z
 SUMMARY:P.O.S.H. vintage shop
@@ -55,7 +55,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261222-1730-nadu@christmas-in-chicago
-DTSTAMP:20261219T200543Z
+DTSTAMP:20261219T202603Z
 DTSTART:20261222T233000Z
 DTEND:20261223T012000Z
 SUMMARY:Dinner at Nadu
@@ -71,7 +71,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261222-1945-sc@christmas-in-chicago
-DTSTAMP:20261219T200543Z
+DTSTAMP:20261219T202603Z
 DTSTART:20261223T014500Z
 DTEND:20261223T040000Z
 SUMMARY:Second City comedy show
@@ -86,7 +86,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223-1130-bigstar@christmas-in-chicago
-DTSTAMP:20261219T200543Z
+DTSTAMP:20261219T202603Z
 DTSTART:20261223T173000Z
 DTEND:20261223T183000Z
 SUMMARY:Lunch at Big Star
@@ -101,7 +101,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223-1235-vintage@christmas-in-chicago
-DTSTAMP:20261219T200543Z
+DTSTAMP:20261219T202603Z
 DTSTART:20261223T183500Z
 DTEND:20261223T203500Z
 SUMMARY:Vintage shopping in Wicker Park
@@ -116,7 +116,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223-1700-twin@christmas-in-chicago
-DTSTAMP:20261219T200543Z
+DTSTAMP:20261219T202603Z
 DTSTART:20261223T230000Z
 DTEND:20261224T003000Z
 SUMMARY:Dinner at Twin Anchors
@@ -130,7 +130,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223-2130-zebra@christmas-in-chicago
-DTSTAMP:20261219T200543Z
+DTSTAMP:20261219T202603Z
 DTSTART:20261224T033000Z
 DTEND:20261224T053000Z
 SUMMARY:Piano bar at the Zebra Lounge
@@ -145,7 +145,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261224-1045-skate@christmas-in-chicago
-DTSTAMP:20261219T200543Z
+DTSTAMP:20261219T202603Z
 DTSTART:20261224T164500Z
 DTEND:20261224T190000Z
 SUMMARY:Ice skating at Maggie Daley Park
@@ -161,9 +161,9 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261224-1320-market@christmas-in-chicago
-DTSTAMP:20261219T200543Z
+DTSTAMP:20261219T202603Z
 DTSTART:20261224T192000Z
-DTEND:20261224T212000Z
+DTEND:20261224T204500Z
 SUMMARY:Lunch at the Christkindlmarket
 LOCATION:Christkindlmarket\, Daley Plaza\, 50 W Washington St\, Chicago\, I
  L 60602
@@ -176,67 +176,79 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20261224-1530-cindys@christmas-in-chicago
-DTSTAMP:20261219T200543Z
-DTSTART:20261224T213000Z
-DTEND:20261224T223000Z
-SUMMARY:Sunset drinks at Cindy's Rooftop
+UID:20261224-1500-cindys@christmas-in-chicago
+DTSTAMP:20261219T202603Z
+DTSTART:20261224T210000Z
+DTEND:20261224T214500Z
+SUMMARY:Drinks at Cindy's Rooftop
 LOCATION:Cindy's Rooftop\, 12 S Michigan Ave\, 13th Floor\, Chicago\, IL 60
  603
 DESCRIPTION:📍 Open in Apple Maps: https://maps.apple.com/place?place-id=
- IB3D3042ABC95AD0C\n\nCocktails over Millennium Park\, sunset at 4:25\nGett
- ing there: 8 min walk\nFull plan: https://warrenlightfoot.github.io/christ
- mas-in-chicago/
+ IB3D3042ABC95AD0C\n\nCocktails over Millennium Park\nGetting there: 8 min 
+ walk\nFull plan: https://warrenlightfoot.github.io/christmas-in-chicago/
 URL:https://maps.apple.com/place?place-id=IB3D3042ABC95AD0C
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20261224-1830-chief@christmas-in-chicago
-DTSTAMP:20261219T200543Z
-DTSTART:20261225T003000Z
-DTEND:20261225T023000Z
-SUMMARY:Christmas Eve dinner at Chief O'Neill's
-LOCATION:Chief O'Neill's\, 3471 N Elston Ave\, Chicago\, IL 60618
+UID:20261224-1600-minghin@christmas-in-chicago
+DTSTAMP:20261219T202603Z
+DTSTART:20261224T220000Z
+DTEND:20261224T221500Z
+SUMMARY:Pick up MingHin takeout
+LOCATION:MingHin Cuisine\, 215 E Ohio St\, Chicago\, IL 60611
 DESCRIPTION:📍 Open in Apple Maps: https://maps.apple.com/place?place-id=
- IF2577CEF8DC4934\n\nIrish pub dinner and a proper Guinness under wall to w
- all Christmas lights\nGetting there: 20 min ride\nFull plan: https://warre
- nlightfoot.github.io/christmas-in-chicago/
-URL:https://maps.apple.com/place?place-id=IF2577CEF8DC4934
+ IE7D8D60A49088186\n\n4 PM takeout for Christmas Eve dinner at home\nGettin
+ g there: 8 min ride\nFull plan: https://warrenlightfoot.github.io/christma
+ s-in-chicago/
+URL:https://maps.apple.com/place?place-id=IE7D8D60A49088186
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20261224-2100-tbd@christmas-in-chicago
-DTSTAMP:20261219T200543Z
-DTSTART:20261225T030000Z
-DTEND:20261225T040000Z
+UID:20261224-1630-tbd@christmas-in-chicago
+DTSTAMP:20261219T202603Z
+DTSTART:20261224T223000Z
+DTEND:20261224T233000Z
+SUMMARY:Christmas Eve dinner at home
+LOCATION:Home
+DESCRIPTION:MingHin at home\, then get ready for church\n\nGetting there: 9
+  min ride\nFull plan: https://warrenlightfoot.github.io/christmas-in-chica
+ go/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-1800-tbd@christmas-in-chicago
+DTSTAMP:20261219T202603Z
+DTSTART:20261225T000000Z
+DTEND:20261225T010000Z
 SUMMARY:Christmas Eve service
-DESCRIPTION:Close out Christmas Eve together\n\nGetting there: 20 min ride\
- nFull plan: https://warrenlightfoot.github.io/christmas-in-chicago/
+DESCRIPTION:6 PM service · church to come\n\nGetting there: 15 min ride\nF
+ ull plan: https://warrenlightfoot.github.io/christmas-in-chicago/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20261226-1315-pequods@christmas-in-chicago
-DTSTAMP:20261219T200543Z
-DTSTART:20261226T191500Z
-DTEND:20261226T204500Z
-SUMMARY:Deep dish lunch at Pequod's
-LOCATION:Pequod's Pizza\, 2207 N Clybourn Ave\, Chicago\, IL 60614
+UID:20261226-1400-denuccis@christmas-in-chicago
+DTSTAMP:20261219T202603Z
+DTSTART:20261226T200000Z
+DTEND:20261226T213000Z
+SUMMARY:Lunch at DeNucci's
+LOCATION:DeNucci's\, 503 W Dickens Ave\, Chicago\, IL 60614
 DESCRIPTION:📍 Open in Apple Maps: https://maps.apple.com/place?place-id=
- I768FEC45F66E7A94\n\nThe famous caramelized crust pan pizza\nGetting there
- : 15 min ride\nFull plan: https://warrenlightfoot.github.io/christmas-in-c
- hicago/
-URL:https://maps.apple.com/place?place-id=I768FEC45F66E7A94
+ IDEA4F23145D8558D\n\nRed sauce Italian and tavern style pizza\nGetting the
+ re: 10 min ride\nFull plan: https://warrenlightfoot.github.io/christmas-in
+ -chicago/
+URL:https://maps.apple.com/place?place-id=IDEA4F23145D8558D
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261226-1715-zoo@christmas-in-chicago
-DTSTAMP:20261219T200543Z
+DTSTAMP:20261219T202603Z
 DTSTART:20261226T231500Z
-DTEND:20261227T001500Z
+DTEND:20261227T003000Z
 SUMMARY:ZooLights at Lincoln Park Zoo
 LOCATION:Lincoln Park Zoo\, 2001 N Clark St\, Chicago\, IL 60614
 DESCRIPTION:📍 Open in Apple Maps: https://maps.apple.com/place?place-id=
@@ -248,23 +260,8 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20261226-1830-mag@christmas-in-chicago
-DTSTAMP:20261219T200543Z
-DTSTART:20261227T003000Z
-DTEND:20261227T014500Z
-SUMMARY:Dinner at Mon Ami Gabi
-LOCATION:Mon Ami Gabi\, 2300 N Lincoln Park W\, Chicago\, IL 60614
-DESCRIPTION:📍 Open in Apple Maps: https://maps.apple.com/place?place-id=
- I693BB74031878FF7\n\nFrench bistro by the zoo\; steak frites and onion sou
- p\nGetting there: 5 min walk\nFull plan: https://warrenlightfoot.github.io
- /christmas-in-chicago/
-URL:https://maps.apple.com/place?place-id=I693BB74031878FF7
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:20261226-2145-magic@christmas-in-chicago
-DTSTAMP:20261219T200543Z
+DTSTAMP:20261219T202603Z
 DTSTART:20261227T034500Z
 DTEND:20261227T060000Z
 SUMMARY:Magic show at Chicago Magic Lounge
@@ -279,7 +276,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261227-1115-drake@christmas-in-chicago
-DTSTAMP:20261219T200543Z
+DTSTAMP:20261219T202603Z
 DTSTART:20261227T171500Z
 DTEND:20261227T184500Z
 SUMMARY:Afternoon tea at The Drake
@@ -294,7 +291,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261227-1315-uc@christmas-in-chicago
-DTSTAMP:20261219T200543Z
+DTSTAMP:20261219T202603Z
 DTSTART:20261227T191500Z
 DTEND:20261227T224000Z
 SUMMARY:Blackhawks vs. Flyers at the United Center
@@ -308,7 +305,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261227-1930-midway@christmas-in-chicago
-DTSTAMP:20261219T200543Z
+DTSTAMP:20261219T202603Z
 DTSTART:20261228T013000Z
 DTEND:20261228T030500Z
 SUMMARY:Fly home from Midway (WN 2921\, 9:05 PM)

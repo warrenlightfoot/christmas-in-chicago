@@ -1,0 +1,30 @@
+name: Tonight's flights
+on:
+  push:
+    branches: [main]
+    paths: [tracker/**, .github/workflows/flights.yml]
+permissions:
+  contents: write
+concurrency:
+  group: flights
+  cancel-in-progress: true
+jobs:
+  first:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps: &steps
+      - uses: actions/checkout@v4
+      - name: Open the live branch
+        env:
+          URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}
+        run: |
+          git clone -q --depth 1 -b live "$URL" live || { git init -q -b live live && git -C live remote add origin "$URL"; }
+          cd live
+          git config user.name "flight tracker"; git config user.email "actions@users.noreply.github.com"
+          git rev-parse -q --verify HEAD || git commit -q --allow-empty -m "live flights"
+      - run: python3 -u tracker/track.py
+  second:
+    needs: first
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps: *steps

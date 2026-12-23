@@ -3,7 +3,7 @@
 <meta name="robots" content="noindex, nofollow"><meta name="format-detection" content="telephone=no">
 <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png"><link rel="icon" type="image/png" sizes="32x32" href="icon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="manifest" href="site.webmanifest"><meta name="apple-mobile-web-app-title" content="Chicago Xmas">
-<meta name="build" content="cee1ebd92d"><meta name="theme-color" content="#ffffff"><title>Christmas in Chicago</title>
+<meta name="build" content="a739c885a8"><meta name="theme-color" content="#ffffff"><title>Christmas in Chicago</title>
 <meta name="description" content="Dec 22 to 27, 2026 · the plan, with every spot one tap from Apple Maps">
 <meta property="og:title" content="Christmas in Chicago"><meta property="og:description" content="Dec 22 to 27 · the plan, with every spot one tap from Apple Maps">
 <meta property="og:image" content="https://warrenlightfoot.github.io/christmas-in-chicago/og-chicago.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -221,11 +221,42 @@ body{min-height:100vh;padding-bottom:env(safe-area-inset-bottom)}
       watch(); live();
     }).catch(function(){}).then(function(){ busy = false; });
   }
-  function wake(){ if (document.hidden) return; live(); if (Date.now() - last > 15000) check(); }
 
-  watch(); live();
-  var sec = today();
-  if (sec && !location.hash) { root.style.scrollBehavior = 'auto'; (sec.querySelector('.is-now, .is-next') || sec).scrollIntoView(); root.style.scrollBehavior = ''; }
+  // where the page opens: now or next; after the day's last plan, tomorrow; before the trip, the top
+  function home(){
+    var hit = document.querySelector('.is-now, .is-next'); if (hit) return hit;
+    try { var d = chicago().day, all = document.querySelectorAll('.day');
+      if (d < all[0].dataset.date) return null;
+      for (var i = 0; i < all.length; i++) if (all[i].dataset.date > d) return all[i]; } catch (e) {}
+    return null;
+  }
+  function jump(el){
+    root.style.scrollBehavior = 'auto';
+    if (el) el.scrollIntoView(); else window.scrollTo(0, 0);
+    root.style.scrollBehavior = '';
+  }
+  // day buttons scroll without leaving a day in the address, so the next open starts at now
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  var touched = false, left = 0;
+  ['touchstart', 'wheel', 'keydown', 'mousedown'].forEach(function(n){ window.addEventListener(n, function(){ touched = true; }, { passive: true }); });
+  document.querySelector('.daybar').addEventListener('click', function(ev){
+    var a = ev.target.closest('.dchip'); if (!a) return; ev.preventDefault();
+    var el = document.querySelector(a.getAttribute('href')); if (el) el.scrollIntoView();
+  });
+  function settle(){ if (!touched) jump(home()); }
+  function wake(){
+    if (document.hidden) { left = left || Date.now(); return; }
+    live();
+    // back after 5 minutes away counts as a fresh open
+    if (left && Date.now() - left > 300000) { touched = false; settle(); }
+    left = 0;
+    if (Date.now() - last > 15000) check();
+  }
+
+  watch(); live(); settle();
+  window.addEventListener('load', settle);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(settle);
   setInterval(live, 15000); setInterval(check, 120000);
   document.addEventListener('visibilitychange', wake); window.addEventListener('pageshow', wake); window.addEventListener('focus', wake);
 })();

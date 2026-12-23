@@ -65,7 +65,7 @@ def main():
         for k, f in FLIGHTS.items():
             a = find(k, log) if fl[k]["phase"] != "landed" else None
             if now >= f["after"]: update(fl[k], f, a, now)
-        state["at"] = int(now)
+        state["at"] = int(now); state["src"] = log
         try: save(state)
         except Exception as e: print("save failed", e, flush=True)
         print(json.dumps(state), log, flush=True)

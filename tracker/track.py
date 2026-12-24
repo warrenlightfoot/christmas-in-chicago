@@ -1,6 +1,6 @@
 """Dec 23, 2026 arrivals. Reads public aircraft positions and keeps them on the `live` branch for the app.
 Stops once both planes are down, or at 5 AM Chicago on Dec 24."""
-import datetime as dt, glob, json, math, os, subprocess, time, urllib.request
+import datetime as dt, glob, html, json, math, os, re, subprocess, time, urllib.request
 
 END = dt.datetime(2026, 12, 24, 11, 0, tzinfo=dt.timezone.utc).timestamp()
 STOP = time.time() + 5.5 * 3600      # one job's share; the second job carries on
@@ -30,6 +30,31 @@ def find(call, log):
         except Exception as e:
             log[host] = str(e)[:80]
     return None
+
+# O'Hare arrivals board: the airline's own estimate while a flight is still on the ground. Read every 5 minutes.
+BOARD = {"FFT1415": ("https://www.airport-ohare.com/flight-status.php?arrival=F91415", -5, -6)}   # UTC offsets: Tampa, Chicago
+
+def parse_board(page, off_dep, off_arr):
+    text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", " ", page))))
+    def at(word, off):
+        for kind in ("Actual", "Estimated"):
+            m = re.search(kind + r" " + word + r" Time:?\s*(\d{1,2}):(\d\d)\s*([ap])m", text, re.I)
+            if m:
+                h = int(m[1]) % 12 + (12 if m[3].lower() == "p" else 0)
+                d = dt.datetime(2026, 12, 23, h, int(m[2]), tzinfo=dt.timezone(dt.timedelta(hours=off)))
+                return int((d + dt.timedelta(days=h < 12)).timestamp())
+    return {"dep": at("Departure", off_dep), "arr": at("Arrival", off_arr)}, text
+
+def board(k, s, now, log):
+    if k not in BOARD or s["phase"] in ("air", "landed") or now - s.get("boardat", 0) < 300: return
+    s["boardat"] = int(now); url, a, b = BOARD[k]
+    try:
+        q = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (christmas-in-chicago family tracker)"})
+        with urllib.request.urlopen(q, timeout=12) as r: e, text = parse_board(r.read().decode("utf8", "replace"), a, b)
+        if e["dep"] and e["arr"]: s["est"] = {**e, "asof": int(now)}
+        s["board"] = "ok" if e["dep"] and e["arr"] else "no times"
+        if s["board"] != "ok": print("board text", text[:3000], flush=True)
+    except Exception as x: s["board"] = str(x)[:80]
 
 def update(s, f, a, now):
     """Fold one reading (or none) into a flight's state."""
@@ -65,6 +90,7 @@ def main():
         for k, f in FLIGHTS.items():
             a = find(k, log) if fl[k]["phase"] != "landed" else None
             if now >= f["after"]: update(fl[k], f, a, now)
+            board(k, fl[k], now, log)
         state["at"] = int(now); state["src"] = log
         try: save(state)
         except Exception as e: print("save failed", e, flush=True)

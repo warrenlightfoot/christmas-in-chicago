@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:20261222-1030-midway@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+DTSTAMP:20261225T013727Z
 DTSTART:20261222T163000Z
 DTEND:20261222T170000Z
 SUMMARY:Warren & Abby land at Midway (WN 1430)
@@ -25,7 +25,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261222-1240-portillos@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+DTSTAMP:20261225T013727Z
 DTSTART:20261222T184000Z
 DTEND:20261222T193500Z
 SUMMARY:Lunch at Portillo's
@@ -40,7 +40,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261222-1340-posh@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+DTSTAMP:20261225T013727Z
 DTSTART:20261222T194000Z
 DTEND:20261222T200500Z
 SUMMARY:P.O.S.H. vintage shop
@@ -55,7 +55,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261222-1405-alice@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+DTSTAMP:20261225T013727Z
 DTSTART:20261222T200500Z
 DTEND:20261222T203000Z
 SUMMARY:Alice & Wonder
@@ -71,7 +71,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261222-1800-nadu@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+DTSTAMP:20261225T013727Z
 DTSTART:20261223T000000Z
 DTEND:20261223T014500Z
 SUMMARY:Dinner at Nadu
@@ -87,7 +87,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261222-2015-sparrow@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+DTSTAMP:20261225T013727Z
 DTSTART:20261223T021500Z
 DTEND:20261223T040000Z
 SUMMARY:Nightcap at Sparrow
@@ -101,20 +101,22 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20261223-0900-tbd@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+UID:20261223-0900-home@christmas-in-chicago
+DTSTAMP:20261225T013727Z
 DTSTART:20261223T150000Z
 DTEND:20261223T180500Z
 SUMMARY:Breakfast & slow morning
-LOCATION:Matt & Karen's place
-DESCRIPTION:Fruit\, eggs\, toast and bacon\n\nFull plan: https://warrenligh
- tfoot.github.io/christmas-in-chicago/
+LOCATION:Old Town Park\, 1140 N Wells St\, Chicago\, IL 60610
+DESCRIPTION:📍 Open in Apple Maps: https://maps.apple.com/place?place-id=
+ I4CAE65AF80E8B2B\n\nFruit\, eggs\, toast and bacon\nFull plan: https://war
+ renlightfoot.github.io/christmas-in-chicago/
+URL:https://maps.apple.com/place?place-id=I4CAE65AF80E8B2B
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223-1230-lpark@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+DTSTAMP:20261225T013727Z
 DTSTART:20261223T183000Z
 DTEND:20261223T193500Z
 SUMMARY:Shopping in Lincoln Park
@@ -138,7 +140,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223-1405-belmont@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+DTSTAMP:20261225T013727Z
 DTSTART:20261223T200500Z
 DTEND:20261223T211500Z
 SUMMARY:Antique Row shopping on Belmont
@@ -160,7 +162,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223-1530-tap@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+DTSTAMP:20261225T013727Z
 DTSTART:20261223T213000Z
 DTEND:20261223T222000Z
 SUMMARY:Drinks at Village Tap
@@ -176,21 +178,23 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20261223-1700-tbd@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+UID:20261223-1700-home@christmas-in-chicago
+DTSTAMP:20261225T013727Z
 DTSTART:20261223T230000Z
 DTEND:20261224T003000Z
-SUMMARY:Dinner
-LOCATION:Matt & Karen's unit
-DESCRIPTION:Matt is cooking\n\nGetting there: 40 min on the L (Brown Line\,
-  Paulina to Sedgwick)\nFull plan: https://warrenlightfoot.github.io/christ
- mas-in-chicago/
+SUMMARY:Dinner at Matt & Karen's
+LOCATION:Old Town Park\, 1140 N Wells St\, Chicago\, IL 60610
+DESCRIPTION:📍 Open in Apple Maps: https://maps.apple.com/place?place-id=
+ I4CAE65AF80E8B2B\n\nMatt is cooking\nGetting there: 40 min on the L (Brown
+  Line\, Paulina to Sedgwick)\nFull plan: https://warrenlightfoot.github.io
+ /christmas-in-chicago/
+URL:https://maps.apple.com/place?place-id=I4CAE65AF80E8B2B
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223-2030-zebra@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+DTSTAMP:20261225T013727Z
 DTSTART:20261224T023000Z
 DTEND:20261224T043000Z
 SUMMARY:Piano bar at the Zebra Lounge
@@ -204,7 +208,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261224-1230-market@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+DTSTAMP:20261225T013727Z
 DTSTART:20261224T183000Z
 DTEND:20261224T203000Z
 SUMMARY:Lunch & ornaments at the Christkindlmarket
@@ -221,7 +225,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261224-1440-cindys@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+DTSTAMP:20261225T013727Z
 DTSTART:20261224T204000Z
 DTEND:20261224T214000Z
 SUMMARY:Drinks at Cindy's Rooftop
@@ -235,94 +239,111 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20261224-1800-tbd@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+UID:20261224-1800-church@christmas-in-chicago
+DTSTAMP:20261225T013727Z
 DTSTART:20261225T000000Z
-DTEND:20261225T010000Z
+DTEND:20261225T004500Z
 SUMMARY:Christmas Eve service
-DESCRIPTION:6 PM service\n\nFull plan: https://warrenlightfoot.github.io/ch
- ristmas-in-chicago/
+LOCATION:Fourth Presbyterian Church\, 126 E Chestnut St\, Chicago\, IL 6061
+ 1
+DESCRIPTION:📍 Open in Apple Maps: https://maps.apple.com/?q=Fourth%20Pre
+ sbyterian%20Church&address=126%20E%20Chestnut%20St%2C%20Chicago%2C%20IL%20
+ 60611\n\n126 E Chestnut\, off Michigan Ave\nGetting there: 16 min walk\nFu
+ ll plan: https://warrenlightfoot.github.io/christmas-in-chicago/
+URL:https://maps.apple.com/?q=Fourth%20Presbyterian%20Church&address=126%20
+ E%20Chestnut%20St%2C%20Chicago%2C%20IL%2060611
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20261224-1930-minghin@christmas-in-chicago
-DTSTAMP:20261224T211832Z
-DTSTART:20261225T013000Z
-DTEND:20261225T014500Z
+UID:20261224-1900-minghin@christmas-in-chicago
+DTSTAMP:20261225T013727Z
+DTSTART:20261225T010000Z
+DTEND:20261225T010500Z
 SUMMARY:Pick up MingHin takeout
 LOCATION:MingHin Cuisine\, 215 E Ohio St\, Chicago\, IL 60611
 DESCRIPTION:📍 Open in Apple Maps: https://maps.apple.com/place?place-id=
- IE7D8D60A49088186\n\nTakeout on the way home from church\nFull plan: https
- ://warrenlightfoot.github.io/christmas-in-chicago/
+ IE7D8D60A49088186\n\nTakeout on the way home from church\nGetting there: 1
+ 3 min walk\nFull plan: https://warrenlightfoot.github.io/christmas-in-chic
+ ago/
 URL:https://maps.apple.com/place?place-id=IE7D8D60A49088186
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20261224-2010-tbd@christmas-in-chicago
-DTSTAMP:20261224T211832Z
-DTSTART:20261225T021000Z
-DTEND:20261225T031000Z
-SUMMARY:Christmas Eve dinner at home
-LOCATION:Home
-DESCRIPTION:MingHin at home\n\nGetting there: 25 min on the L (Red Line\, G
- rand to Clark/Division)\nFull plan: https://warrenlightfoot.github.io/chri
- stmas-in-chicago/
+UID:20261224-1930-home@christmas-in-chicago
+DTSTAMP:20261225T013727Z
+DTSTART:20261225T013000Z
+DTEND:20261225T023000Z
+SUMMARY:Christmas Eve dinner at Matt & Karen's
+LOCATION:Old Town Park\, 1140 N Wells St\, Chicago\, IL 60610
+DESCRIPTION:📍 Open in Apple Maps: https://maps.apple.com/place?place-id=
+ I4CAE65AF80E8B2B\n\nMingHin takeout\nGetting there: 25 min on the L (Red L
+ ine\, Grand to Clark/Division)\nFull plan: https://warrenlightfoot.github.
+ io/christmas-in-chicago/
+URL:https://maps.apple.com/place?place-id=I4CAE65AF80E8B2B
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20261224-2110-tbd@christmas-in-chicago
-DTSTAMP:20261224T211832Z
-DTSTART:20261225T031000Z
-DTEND:20261225T041500Z
+UID:20261224-2030-home@christmas-in-chicago
+DTSTAMP:20261225T013727Z
+DTSTART:20261225T023000Z
+DTEND:20261225T040000Z
 SUMMARY:Opening presents
-LOCATION:Home
-DESCRIPTION:After dinner\n\nFull plan: https://warrenlightfoot.github.io/ch
- ristmas-in-chicago/
+LOCATION:Old Town Park\, 1140 N Wells St\, Chicago\, IL 60610
+DESCRIPTION:📍 Open in Apple Maps: https://maps.apple.com/place?place-id=
+ I4CAE65AF80E8B2B\n\nAfter dinner\nFull plan: https://warrenlightfoot.githu
+ b.io/christmas-in-chicago/
+URL:https://maps.apple.com/place?place-id=I4CAE65AF80E8B2B
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20261225-1030-tbd@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+UID:20261225-1030-home@christmas-in-chicago
+DTSTAMP:20261225T013727Z
 DTSTART:20261225T163000Z
 DTEND:20261225T180000Z
 SUMMARY:Christmas brunch
-LOCATION:Matt & Karen's unit
-DESCRIPTION:Everyone together before heading up to 8\n\nFull plan: https://
- warrenlightfoot.github.io/christmas-in-chicago/
+LOCATION:Old Town Park\, 1140 N Wells St\, Chicago\, IL 60610
+DESCRIPTION:📍 Open in Apple Maps: https://maps.apple.com/place?place-id=
+ I4CAE65AF80E8B2B\n\nEveryone together before heading up to 8\nFull plan: h
+ ttps://warrenlightfoot.github.io/christmas-in-chicago/
+URL:https://maps.apple.com/place?place-id=I4CAE65AF80E8B2B
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20261225-1200-tbd@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+UID:20261225-1200-home@christmas-in-chicago
+DTSTAMP:20261225T013727Z
 DTSTART:20261225T180000Z
 DTEND:20261225T213000Z
 SUMMARY:Christmas on the 8th floor
-LOCATION:Amenity floor\, Old Town Park
-DESCRIPTION:Private room from noon to 6\, with a cocktail bar and food\n\nF
- ull plan: https://warrenlightfoot.github.io/christmas-in-chicago/
+LOCATION:Old Town Park\, 1140 N Wells St\, Chicago\, IL 60610
+DESCRIPTION:📍 Open in Apple Maps: https://maps.apple.com/place?place-id=
+ I4CAE65AF80E8B2B\n\nPrivate room from noon to 6\, with a cocktail bar and 
+ food\nFull plan: https://warrenlightfoot.github.io/christmas-in-chicago/
+URL:https://maps.apple.com/place?place-id=I4CAE65AF80E8B2B
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:20261225-1530-tbd@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+UID:20261225-1530-home@christmas-in-chicago
+DTSTAMP:20261225T013727Z
 DTSTART:20261225T213000Z
 DTEND:20261226T000000Z
 SUMMARY:Christmas dinner
-LOCATION:Amenity floor\, Old Town Park
-DESCRIPTION:Andrea & James are cooking\n\nFull plan: https://warrenlightfoo
- t.github.io/christmas-in-chicago/
+LOCATION:Old Town Park\, 1140 N Wells St\, Chicago\, IL 60610
+DESCRIPTION:📍 Open in Apple Maps: https://maps.apple.com/place?place-id=
+ I4CAE65AF80E8B2B\n\nAndrea & James are cooking\nFull plan: https://warrenl
+ ightfoot.github.io/christmas-in-chicago/
+URL:https://maps.apple.com/place?place-id=I4CAE65AF80E8B2B
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261226-1030-skate@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+DTSTAMP:20261225T013727Z
 DTSTART:20261226T163000Z
 DTEND:20261226T180000Z
 SUMMARY:Ice skating at Maggie Daley Park
@@ -339,7 +360,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261226-1400-denuccis@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+DTSTAMP:20261225T013727Z
 DTSTART:20261226T200000Z
 DTEND:20261226T213000Z
 SUMMARY:Lunch at DeNucci's
@@ -354,7 +375,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261226-1630-zoo@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+DTSTAMP:20261225T013727Z
 DTSTART:20261226T223000Z
 DTEND:20261226T234500Z
 SUMMARY:ZooLights at Lincoln Park Zoo
@@ -369,7 +390,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:20261227-1930-midway@christmas-in-chicago
-DTSTAMP:20261224T211832Z
+DTSTAMP:20261225T013727Z
 DTSTART:20261228T013000Z
 DTEND:20261228T030500Z
 SUMMARY:Fly home from Midway (WN 2921\, 9:05 PM)
